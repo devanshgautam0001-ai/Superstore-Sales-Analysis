@@ -139,3 +139,4 @@ Successfully performed data cleaning, exploratory data analysis, and dashboard d
 Devansh Gautam
 
 Data Analytics Internship – Week 1 Project
+<img width="1917" height="1078" alt="image" src="https://github.com/user-attachments/assets/4123ff8e-596f-498b-81af-e65994702ed8" />
